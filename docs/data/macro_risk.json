@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T03:55:53+09:00",
+    "generated_at": "2026-11-30T13:21:45+09:00",
     "source": "REPOSITORY_DATA_ONLY",
     "historical_source": {
       "source": "CURRENT_FILE",
@@ -29,7 +29,7 @@
       },
       "VIX": {
         "name": "VIX 변화",
-        "value": 38.398,
+        "value": 40.99,
         "unit": "%",
         "source": "STEP3_CURRENT"
       },
