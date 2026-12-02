@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T17:19:06+09:00",
+    "generated_at": "2026-12-03T03:20:59+09:00",
     "source": "REPOSITORY_DATA_ONLY",
     "historical_source": {
       "source": "CURRENT_FILE",
       "counts": {
-        "US10Y": 189,
-        "VIX": 190,
+        "US10Y": 190,
+        "VIX": 191,
         "US_HY_SPREAD": 190,
-        "USDKRW": 189
+        "USDKRW": 190
       }
     },
     "normalization": "percentile of STEP04 transformed macro signals; high = higher upward pressure",
@@ -17,19 +17,19 @@
     "external_network_required": false
   },
   "current": {
-    "score": 67.6,
-    "state": "HIGH",
-    "date": "2026-12-02",
+    "score": 40.8,
+    "state": "CALM",
+    "date": "2026-12-03",
     "raw": {
       "US10Y": {
         "name": "미국 10년물 변화",
-        "value": 14.0,
+        "value": -16.0,
         "unit": "bp",
         "source": "STEP3_CURRENT"
       },
       "VIX": {
         "name": "VIX 변화",
-        "value": 40.987,
+        "value": -18.845,
         "unit": "%",
         "source": "STEP3_CURRENT"
       },
@@ -41,27 +41,19 @@
       },
       "USDKRW": {
         "name": "USD/KRW 변화",
-        "value": -1.607,
+        "value": 0.33,
         "unit": "%",
         "source": "STEP3_CURRENT"
       }
     },
     "normalized": {
-      "US10Y": 76.72,
-      "VIX": 96.84,
+      "US10Y": 16.32,
+      "VIX": 12.57,
       "US_HY_SPREAD": 81.05,
-      "USDKRW": 15.87
+      "USDKRW": 53.16
     }
   },
   "points": [
-    {
-      "date": "2019-05-01",
-      "us10y": 21.5,
-      "vix": 93.5,
-      "hy": 73.5,
-      "usdkrw": 98.5,
-      "macro_tension": 71.8
-    },
     {
       "date": "2019-06-01",
       "us10y": 2.0,
@@ -773,6 +765,14 @@
       "hy": 49.6,
       "usdkrw": 14.6,
       "macro_tension": 52.2
+    },
+    {
+      "date": "2026-11-01",
+      "us10y": 14.6,
+      "vix": 94.6,
+      "hy": 82.9,
+      "usdkrw": 52.9,
+      "macro_tension": 61.2
     }
   ]
 }
