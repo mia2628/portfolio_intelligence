@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T06:41:31+09:00",
+    "generated_at": "2026-12-04T20:10:23+09:00",
     "history_rows": 68,
     "retention_days": 365,
     "same_day_policy": "REPLACE",
@@ -545,11 +545,11 @@
     },
     {
       "date": "2026-12-04",
-      "generated_at": "2026-12-04T06:41:31+09:00",
-      "risk": 47.1,
+      "generated_at": "2026-12-04T20:10:23+09:00",
+      "risk": 46.97,
       "health": 74.1,
       "opportunity_asset": "Gold",
-      "opportunity_score": 60.62
+      "opportunity_score": 60.63
     }
   ],
   "summary": {
@@ -559,12 +559,12 @@
       "from": "2026-11-24",
       "to": "2026-12-04",
       "risk": {
-        "current": 47.1,
-        "delta": -9.18,
+        "current": 46.97,
+        "delta": -9.31,
         "direction": "DOWN",
-        "min": 47.1,
+        "min": 46.97,
         "max": 56.84,
-        "avg": 55.23
+        "avg": 55.22
       },
       "health": {
         "current": 74.1,
@@ -575,11 +575,11 @@
         "avg": 74.1
       },
       "opportunity": {
-        "current": 60.62,
-        "delta": 1.66,
+        "current": 60.63,
+        "delta": 1.67,
         "direction": "UP",
         "min": 58.95,
-        "max": 60.62,
+        "max": 60.63,
         "avg": 59.23
       },
       "dominant_opportunity_asset": "Gold"
@@ -590,10 +590,10 @@
       "from": "2026-10-21",
       "to": "2026-12-04",
       "risk": {
-        "current": 47.1,
-        "delta": -4.82,
+        "current": 46.97,
+        "delta": -4.95,
         "direction": "DOWN",
-        "min": 47.1,
+        "min": 46.97,
         "max": 57.01,
         "avg": 55.08
       },
@@ -606,11 +606,11 @@
         "avg": 74.05
       },
       "opportunity": {
-        "current": 60.62,
-        "delta": 1.96,
+        "current": 60.63,
+        "delta": 1.97,
         "direction": "UP",
         "min": 58.53,
-        "max": 60.62,
+        "max": 60.63,
         "avg": 58.83
       },
       "dominant_opportunity_asset": "Gold"
