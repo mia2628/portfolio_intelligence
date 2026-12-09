@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T16:49:10+09:00",
+    "generated_at": "2026-12-09T15:57:14+09:00",
     "basis": "INVESTED_PRINCIPAL",
     "privacy_amounts": true,
     "version": "STEP13_v8_2",
@@ -48,13 +48,13 @@
     "total_invested": 20951735
   },
   "risk": {
-    "score": 46.78,
+    "score": 46.84,
     "label": "NEUTRAL",
     "contributors": [
       {
         "indicator": "US_HY_SPREAD",
-        "adjusted": 54.12,
-        "contribution": 11.8806,
+        "adjusted": 54.41,
+        "contribution": 11.9442,
         "explanation": ""
       },
       {
@@ -87,7 +87,7 @@
     },
     {
       "asset": "Domestic_Equity",
-      "score": 56.08,
+      "score": 56.07,
       "label": "ATTRACTIVE",
       "components": {
         "target": 50.0,
@@ -100,7 +100,7 @@
     },
     {
       "asset": "Bond",
-      "score": 50.39,
+      "score": 50.38,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
@@ -113,7 +113,7 @@
     },
     {
       "asset": "Foreign_Equity",
-      "score": 50.15,
+      "score": 50.14,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
