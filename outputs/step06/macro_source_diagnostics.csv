@@ -1,5 +1,5 @@
 ﻿Asset,Raw_STEP3_Macro,Normalized_Macro_0_100,Source,Scale_Detection,Status
-Domestic_Equity,0.0585,50.59,LONG:Score,STEP3_-5_TO_5,ACTUAL
-Foreign_Equity,-0.2063,47.94,LONG:Score,STEP3_-5_TO_5,ACTUAL
-Bond,-0.2058,47.94,LONG:Score,STEP3_-5_TO_5,ACTUAL
-Gold,-0.1478,48.52,LONG:Score,STEP3_-5_TO_5,ACTUAL
+Domestic_Equity,0.1378,51.38,LONG:Score,STEP3_-5_TO_5,ACTUAL
+Foreign_Equity,-0.105,48.95,LONG:Score,STEP3_-5_TO_5,ACTUAL
+Bond,-0.0868,49.13,LONG:Score,STEP3_-5_TO_5,ACTUAL
+Gold,-0.1631,48.37,LONG:Score,STEP3_-5_TO_5,ACTUAL
