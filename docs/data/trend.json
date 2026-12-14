@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T20:44:15+09:00",
-    "history_rows": 73,
+    "generated_at": "2026-12-14T19:10:10+09:00",
+    "history_rows": 74,
     "retention_days": 365,
     "same_day_policy": "REPLACE",
     "version": "STEP13_TREND_v9"
@@ -590,21 +590,29 @@
       "health": 74.1,
       "opportunity_asset": "Gold",
       "opportunity_score": 60.58
+    },
+    {
+      "date": "2026-12-14",
+      "generated_at": "2026-12-14T19:10:10+09:00",
+      "risk": 46.62,
+      "health": 74.1,
+      "opportunity_asset": "Gold",
+      "opportunity_score": 60.58
     }
   ],
   "summary": {
     "7": {
       "days_requested": 7,
       "points": 7,
-      "from": "2026-12-01",
-      "to": "2026-12-11",
+      "from": "2026-12-04",
+      "to": "2026-12-14",
       "risk": {
-        "current": 46.6,
-        "delta": -10.24,
+        "current": 46.62,
+        "delta": -0.35,
         "direction": "DOWN",
         "min": 46.52,
-        "max": 56.84,
-        "avg": 48.17
+        "max": 46.97,
+        "avg": 46.71
       },
       "health": {
         "current": 74.1,
@@ -616,26 +624,26 @@
       },
       "opportunity": {
         "current": 60.58,
-        "delta": 1.58,
-        "direction": "UP",
-        "min": 59.0,
+        "delta": -0.05,
+        "direction": "FLAT",
+        "min": 60.58,
         "max": 60.75,
-        "avg": 60.43
+        "avg": 60.65
       },
       "dominant_opportunity_asset": "Gold"
     },
     "30": {
       "days_requested": 30,
       "points": 30,
-      "from": "2026-10-29",
-      "to": "2026-12-11",
+      "from": "2026-10-30",
+      "to": "2026-12-14",
       "risk": {
-        "current": 46.6,
-        "delta": -6.46,
+        "current": 46.62,
+        "delta": -6.41,
         "direction": "DOWN",
         "min": 46.52,
         "max": 57.01,
-        "avg": 54.12
+        "avg": 53.9
       },
       "health": {
         "current": 74.1,
@@ -651,7 +659,7 @@
         "direction": "UP",
         "min": 58.53,
         "max": 60.75,
-        "avg": 59.17
+        "avg": 59.24
       },
       "dominant_opportunity_asset": "Gold"
     }
