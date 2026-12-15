@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T19:10:10+09:00",
+    "generated_at": "2026-12-16T01:12:36+09:00",
     "basis": "INVESTED_PRINCIPAL",
     "privacy_amounts": true,
     "version": "STEP13_v8_2",
@@ -48,19 +48,19 @@
     "total_invested": 20951735
   },
   "risk": {
-    "score": 46.62,
+    "score": 47.23,
     "label": "NEUTRAL",
     "contributors": [
       {
         "indicator": "US_HY_SPREAD",
-        "adjusted": 54.85,
-        "contribution": 12.0395,
+        "adjusted": 55.44,
+        "contribution": 12.1701,
         "explanation": ""
       },
       {
         "indicator": "VIX",
-        "adjusted": 37.04,
-        "contribution": 9.9372,
+        "adjusted": 38.82,
+        "contribution": 10.4162,
         "explanation": ""
       },
       {
@@ -74,7 +74,7 @@
   "opportunity": [
     {
       "asset": "Gold",
-      "score": 60.58,
+      "score": 60.61,
       "label": "ATTRACTIVE",
       "components": {
         "target": 80.75,
@@ -87,7 +87,7 @@
     },
     {
       "asset": "Domestic_Equity",
-      "score": 56.54,
+      "score": 56.24,
       "label": "ATTRACTIVE",
       "components": {
         "target": 50.0,
@@ -99,21 +99,8 @@
       "explanation": ""
     },
     {
-      "asset": "Foreign_Equity",
-      "score": 50.81,
-      "label": "NEUTRAL",
-      "components": {
-        "target": 50.0,
-        "macro": null,
-        "risk_adj": null,
-        "history": null,
-        "drawdown": 48.7
-      },
-      "explanation": ""
-    },
-    {
       "asset": "Bond",
-      "score": 50.74,
+      "score": 50.72,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
@@ -121,6 +108,19 @@
         "risk_adj": null,
         "history": null,
         "drawdown": 51.17
+      },
+      "explanation": ""
+    },
+    {
+      "asset": "Foreign_Equity",
+      "score": 50.5,
+      "label": "NEUTRAL",
+      "components": {
+        "target": 50.0,
+        "macro": null,
+        "risk_adj": null,
+        "history": null,
+        "drawdown": 48.7
       },
       "explanation": ""
     }
