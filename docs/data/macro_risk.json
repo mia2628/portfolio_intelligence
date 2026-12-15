@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T17:04:25+09:00",
+    "generated_at": "2026-12-16T01:53:53+09:00",
     "source": "REPOSITORY_DATA_ONLY",
     "historical_source": {
       "source": "CURRENT_FILE",
@@ -17,9 +17,9 @@
     "external_network_required": false
   },
   "current": {
-    "score": 38.3,
+    "score": 40.3,
     "state": "CALM",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "raw": {
       "US10Y": {
         "name": "미국 10년물 변화",
@@ -29,13 +29,13 @@
       },
       "VIX": {
         "name": "VIX 변화",
-        "value": -10.71,
+        "value": -8.395,
         "unit": "%",
         "source": "STEP3_CURRENT"
       },
       "US_HY_SPREAD": {
         "name": "하이일드 스프레드 변화",
-        "value": 0.743,
+        "value": 1.257,
         "unit": "bp",
         "source": "STEP3_CURRENT"
       },
@@ -48,8 +48,8 @@
     },
     "normalized": {
       "US10Y": 16.32,
-      "VIX": 23.56,
-      "US_HY_SPREAD": 60.21,
+      "VIX": 30.37,
+      "US_HY_SPREAD": 61.26,
       "USDKRW": 53.16
     }
   },
