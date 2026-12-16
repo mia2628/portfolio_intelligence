@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T01:12:36+09:00",
+    "generated_at": "2026-12-16T18:59:27+09:00",
     "history_rows": 75,
     "retention_days": 365,
     "same_day_policy": "REPLACE",
@@ -601,11 +601,11 @@
     },
     {
       "date": "2026-12-16",
-      "generated_at": "2026-12-16T01:12:36+09:00",
-      "risk": 47.23,
-      "health": 74.1,
+      "generated_at": "2026-12-16T18:59:27+09:00",
+      "risk": 47.38,
+      "health": 74.23,
       "opportunity_asset": "Gold",
-      "opportunity_score": 60.61
+      "opportunity_score": 60.59
     }
   ],
   "summary": {
@@ -615,25 +615,25 @@
       "from": "2026-12-07",
       "to": "2026-12-16",
       "risk": {
-        "current": 47.23,
-        "delta": 0.56,
+        "current": 47.38,
+        "delta": 0.71,
         "direction": "UP",
         "min": 46.52,
-        "max": 47.23,
-        "avg": 46.75
+        "max": 47.38,
+        "avg": 46.77
       },
       "health": {
-        "current": 74.1,
-        "delta": 0.0,
-        "direction": "FLAT",
+        "current": 74.23,
+        "delta": 0.13,
+        "direction": "UP",
         "min": 74.1,
-        "max": 74.1,
-        "avg": 74.1
+        "max": 74.23,
+        "avg": 74.12
       },
       "opportunity": {
-        "current": 60.61,
-        "delta": -0.05,
-        "direction": "FLAT",
+        "current": 60.59,
+        "delta": -0.07,
+        "direction": "DOWN",
         "min": 60.58,
         "max": 60.75,
         "avg": 60.65
@@ -646,24 +646,24 @@
       "from": "2026-11-02",
       "to": "2026-12-16",
       "risk": {
-        "current": 47.23,
-        "delta": -5.88,
+        "current": 47.38,
+        "delta": -5.73,
         "direction": "DOWN",
         "min": 46.52,
         "max": 57.01,
-        "avg": 53.71
+        "avg": 53.72
       },
       "health": {
-        "current": 74.1,
-        "delta": 0.09,
+        "current": 74.23,
+        "delta": 0.22,
         "direction": "UP",
         "min": 74.01,
-        "max": 74.1,
+        "max": 74.23,
         "avg": 74.07
       },
       "opportunity": {
-        "current": 60.61,
-        "delta": 2.08,
+        "current": 60.59,
+        "delta": 2.06,
         "direction": "UP",
         "min": 58.53,
         "max": 60.75,
