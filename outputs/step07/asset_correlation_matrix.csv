@@ -1,5 +1,5 @@
 ﻿Asset,Domestic_Equity,Foreign_Equity,Bond,Gold
-Domestic_Equity,1.0,0.5716,-0.1586,0.1702
-Foreign_Equity,0.5716,1.0,-0.0157,0.0501
-Bond,-0.1586,-0.0157,1.0,0.1929
-Gold,0.1702,0.0501,0.1929,1.0
+Domestic_Equity,1.0,0.5716,-0.1586,0.1955
+Foreign_Equity,0.5716,1.0,-0.0157,0.0527
+Bond,-0.1586,-0.0157,1.0,0.1698
+Gold,0.1955,0.0527,0.1698,1.0
