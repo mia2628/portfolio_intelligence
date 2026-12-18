@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T11:43:47+09:00",
+    "generated_at": "2026-12-18T10:42:01+09:00",
     "basis": "INVESTED_PRINCIPAL",
     "privacy_amounts": true,
     "version": "STEP13_v8_2",
@@ -48,19 +48,19 @@
     "total_invested": 20951735
   },
   "risk": {
-    "score": 47.93,
+    "score": 48.27,
     "label": "NEUTRAL",
     "contributors": [
       {
         "indicator": "US_HY_SPREAD",
-        "adjusted": 57.04,
-        "contribution": 12.5219,
+        "adjusted": 57.79,
+        "contribution": 12.6857,
         "explanation": ""
       },
       {
         "indicator": "VIX",
-        "adjusted": 40.39,
-        "contribution": 10.8357,
+        "adjusted": 41.05,
+        "contribution": 11.0143,
         "explanation": ""
       },
       {
@@ -74,20 +74,20 @@
   "opportunity": [
     {
       "asset": "Gold",
-      "score": 60.53,
+      "score": 61.38,
       "label": "ATTRACTIVE",
       "components": {
         "target": 80.75,
         "macro": null,
         "risk_adj": null,
         "history": null,
-        "drawdown": 66.64
+        "drawdown": 75.44
       },
       "explanation": ""
     },
     {
       "asset": "Domestic_Equity",
-      "score": 56.45,
+      "score": 56.38,
       "label": "ATTRACTIVE",
       "components": {
         "target": 50.0,
@@ -99,21 +99,8 @@
       "explanation": ""
     },
     {
-      "asset": "Foreign_Equity",
-      "score": 50.42,
-      "label": "NEUTRAL",
-      "components": {
-        "target": 50.0,
-        "macro": null,
-        "risk_adj": null,
-        "history": null,
-        "drawdown": 49.34
-      },
-      "explanation": ""
-    },
-    {
       "asset": "Bond",
-      "score": 50.41,
+      "score": 50.37,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
@@ -123,10 +110,23 @@
         "drawdown": 48.01
       },
       "explanation": ""
+    },
+    {
+      "asset": "Foreign_Equity",
+      "score": 50.35,
+      "label": "NEUTRAL",
+      "components": {
+        "target": 50.0,
+        "macro": null,
+        "risk_adj": null,
+        "history": null,
+        "drawdown": 49.34
+      },
+      "explanation": ""
     }
   ],
   "health": {
-    "score": 74.23,
+    "score": 74.24,
     "label": "GOOD",
     "components": [
       {
@@ -149,7 +149,7 @@
       },
       {
         "name": "Correlation_Diversification",
-        "score": 77.26,
+        "score": 77.32,
         "effective_weight": 0.1667,
         "status": "SCORED"
       },

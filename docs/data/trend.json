@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T11:43:47+09:00",
-    "history_rows": 76,
+    "generated_at": "2026-12-18T10:42:01+09:00",
+    "history_rows": 77,
     "retention_days": 365,
     "same_day_policy": "REPLACE",
     "version": "STEP13_TREND_v9"
@@ -614,68 +614,76 @@
       "health": 74.23,
       "opportunity_asset": "Gold",
       "opportunity_score": 60.53
+    },
+    {
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18T10:42:01+09:00",
+      "risk": 48.27,
+      "health": 74.24,
+      "opportunity_asset": "Gold",
+      "opportunity_score": 61.38
     }
   ],
   "summary": {
     "7": {
       "days_requested": 7,
       "points": 7,
-      "from": "2026-12-08",
-      "to": "2026-12-17",
+      "from": "2026-12-09",
+      "to": "2026-12-18",
       "risk": {
-        "current": 47.93,
-        "delta": 1.15,
+        "current": 48.27,
+        "delta": 1.43,
         "direction": "UP",
         "min": 46.52,
-        "max": 47.93,
-        "avg": 46.95
+        "max": 48.27,
+        "avg": 47.17
       },
       "health": {
-        "current": 74.23,
-        "delta": 0.13,
+        "current": 74.24,
+        "delta": 0.14,
         "direction": "UP",
         "min": 74.1,
-        "max": 74.23,
-        "avg": 74.14
+        "max": 74.24,
+        "avg": 74.16
       },
       "opportunity": {
-        "current": 60.53,
-        "delta": -0.22,
-        "direction": "DOWN",
+        "current": 61.38,
+        "delta": 0.63,
+        "direction": "UP",
         "min": 60.53,
-        "max": 60.75,
-        "avg": 60.63
+        "max": 61.38,
+        "avg": 60.72
       },
       "dominant_opportunity_asset": "Gold"
     },
     "30": {
       "days_requested": 30,
       "points": 30,
-      "from": "2026-11-03",
-      "to": "2026-12-17",
+      "from": "2026-11-04",
+      "to": "2026-12-18",
       "risk": {
-        "current": 47.93,
-        "delta": -5.5,
+        "current": 48.27,
+        "delta": -8.27,
         "direction": "DOWN",
         "min": 46.52,
         "max": 57.01,
-        "avg": 53.54
+        "avg": 53.37
       },
       "health": {
-        "current": 74.23,
-        "delta": 0.22,
+        "current": 74.24,
+        "delta": 0.23,
         "direction": "UP",
         "min": 74.01,
-        "max": 74.23,
-        "avg": 74.08
+        "max": 74.24,
+        "avg": 74.09
       },
       "opportunity": {
-        "current": 60.53,
-        "delta": 1.66,
+        "current": 61.38,
+        "delta": 2.65,
         "direction": "UP",
         "min": 58.54,
-        "max": 60.75,
-        "avg": 59.38
+        "max": 61.38,
+        "avg": 59.46
       },
       "dominant_opportunity_asset": "Gold"
     }
