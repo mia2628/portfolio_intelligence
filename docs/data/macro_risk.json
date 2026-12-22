@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T04:58:42+09:00",
+    "generated_at": "2026-12-22T13:00:12+09:00",
     "source": "REPOSITORY_DATA_ONLY",
     "historical_source": {
       "source": "CURRENT_FILE",
@@ -17,7 +17,7 @@
     "external_network_required": false
   },
   "current": {
-    "score": 42.5,
+    "score": 41.1,
     "state": "CALM",
     "date": "2026-12-22",
     "raw": {
@@ -29,28 +29,28 @@
       },
       "VIX": {
         "name": "VIX 변화",
-        "value": -6.392,
+        "value": -8.393,
         "unit": "%",
         "source": "STEP3_CURRENT"
       },
       "US_HY_SPREAD": {
         "name": "하이일드 스프레드 변화",
-        "value": 3.285,
+        "value": 3.297,
         "unit": "bp",
         "source": "STEP3_CURRENT"
       },
       "USDKRW": {
         "name": "USD/KRW 변화",
-        "value": 0.33,
+        "value": 0.264,
         "unit": "%",
         "source": "STEP3_CURRENT"
       }
     },
     "normalized": {
       "US10Y": 16.32,
-      "VIX": 33.51,
-      "US_HY_SPREAD": 67.02,
-      "USDKRW": 53.16
+      "VIX": 29.84,
+      "US_HY_SPREAD": 66.49,
+      "USDKRW": 51.58
     }
   },
   "points": [
@@ -771,8 +771,8 @@
       "us10y": 14.6,
       "vix": 94.6,
       "hy": 82.9,
-      "usdkrw": 52.9,
-      "macro_tension": 61.2
+      "usdkrw": 50.4,
+      "macro_tension": 60.6
     }
   ]
 }
