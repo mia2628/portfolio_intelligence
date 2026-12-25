@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T11:52:49+09:00",
+    "generated_at": "2026-12-25T11:43:11+09:00",
     "basis": "INVESTED_PRINCIPAL",
     "privacy_amounts": true,
     "version": "STEP13_v8_2",
@@ -53,8 +53,8 @@
     "contributors": [
       {
         "indicator": "US_HY_SPREAD",
-        "adjusted": 57.67,
-        "contribution": 12.6592,
+        "adjusted": 57.68,
+        "contribution": 12.662,
         "explanation": ""
       },
       {
@@ -74,7 +74,7 @@
   "opportunity": [
     {
       "asset": "Gold",
-      "score": 61.41,
+      "score": 61.38,
       "label": "ATTRACTIVE",
       "components": {
         "target": 80.75,
@@ -87,7 +87,7 @@
     },
     {
       "asset": "Domestic_Equity",
-      "score": 56.91,
+      "score": 56.94,
       "label": "ATTRACTIVE",
       "components": {
         "target": 50.0,
@@ -100,7 +100,7 @@
     },
     {
       "asset": "Foreign_Equity",
-      "score": 50.94,
+      "score": 51.0,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
@@ -113,7 +113,7 @@
     },
     {
       "asset": "Bond",
-      "score": 50.64,
+      "score": 50.58,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
