@@ -1,5 +1,5 @@
 ﻿Asset,Current_Weight,Target_Weight,Lower_Bound_Pct,Upper_Bound_Pct,Target_Gap,Target_Gap_Score,Macro_Environment_Score,Macro_Source,Risk_Score,Risk_Adjustment_Score,Historical_Context_Score,Drawdown_Score,Opportunity_Score,Opportunity_State,Korean_Comment
-Domestic_Equity,25.1454,,,,,50.0,51.97,STEP3_ACTUAL,47.07,52.93,62.22,90.0,56.91,ATTRACTIVE,"국내주식: 고점 대비 낙폭이 있어 분할매수 매력이 높아졌습니다, 유사한 과거 국면 이후 수익흐름이 상대적으로 우호적이었습니다."
-Foreign_Equity,17.384,,,,,50.0,49.61,STEP3_ACTUAL,46.92,53.08,53.27,49.34,50.94,NEUTRAL,해외주식: 정책·거시환경·위험·과거 국면이 전반적으로 중립적입니다.
-Bond,48.6436,,,,,50.0,50.24,STEP3_ACTUAL,47.95,52.05,52.47,48.01,50.64,NEUTRAL,채권: 정책·거시환경·위험·과거 국면이 전반적으로 중립적입니다.
-Gold,6.9285,20.0,18.0,22.0,13.0715,80.75,48.37,STEP3_ACTUAL,48.39,51.61,48.15,75.44,61.41,ATTRACTIVE,"금: 현재 6.9%로 정책 하한 18.0%보다 11.1%p 낮아 신규자금 보충 우선순위가 높습니다, 고점 대비 낙폭이 있어 분할매수 매력이 높아졌습니다."
+Domestic_Equity,25.1454,,,,,50.0,52.09,STEP3_ACTUAL,47.07,52.93,62.22,90.0,56.94,ATTRACTIVE,"국내주식: 고점 대비 낙폭이 있어 분할매수 매력이 높아졌습니다, 유사한 과거 국면 이후 수익흐름이 상대적으로 우호적이었습니다."
+Foreign_Equity,17.384,,,,,50.0,49.85,STEP3_ACTUAL,46.93,53.07,53.27,49.34,51.0,NEUTRAL,해외주식: 정책·거시환경·위험·과거 국면이 전반적으로 중립적입니다.
+Bond,48.6436,,,,,50.0,50.0,STEP3_ACTUAL,47.95,52.05,52.47,48.01,50.58,NEUTRAL,채권: 정책·거시환경·위험·과거 국면이 전반적으로 중립적입니다.
+Gold,6.9285,20.0,18.0,22.0,13.0715,80.75,48.27,STEP3_ACTUAL,48.39,51.61,48.15,75.44,61.38,ATTRACTIVE,"금: 현재 6.9%로 정책 하한 18.0%보다 11.1%p 낮아 신규자금 보충 우선순위가 높습니다, 고점 대비 낙폭이 있어 분할매수 매력이 높아졌습니다."
