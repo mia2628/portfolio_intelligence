@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T11:18:04+09:00",
+    "generated_at": "2026-12-29T13:20:22+09:00",
     "basis": "INVESTED_PRINCIPAL",
     "privacy_amounts": true,
     "version": "STEP13_v8_2",
@@ -87,7 +87,7 @@
     },
     {
       "asset": "Domestic_Equity",
-      "score": 56.94,
+      "score": 57.21,
       "label": "ATTRACTIVE",
       "components": {
         "target": 50.0,
@@ -113,7 +113,7 @@
     },
     {
       "asset": "Bond",
-      "score": 50.58,
+      "score": 50.98,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
