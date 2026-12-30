@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T13:20:22+09:00",
+    "generated_at": "2026-12-30T11:54:53+09:00",
     "basis": "INVESTED_PRINCIPAL",
     "privacy_amounts": true,
     "version": "STEP13_v8_2",
@@ -48,13 +48,13 @@
     "total_invested": 20951735
   },
   "risk": {
-    "score": 47.07,
+    "score": 47.06,
     "label": "NEUTRAL",
     "contributors": [
       {
         "indicator": "US_HY_SPREAD",
-        "adjusted": 57.68,
-        "contribution": 12.662,
+        "adjusted": 57.63,
+        "contribution": 12.6503,
         "explanation": ""
       },
       {
