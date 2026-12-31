@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T11:54:53+09:00",
+    "generated_at": "2026-12-31T11:56:11+09:00",
     "basis": "INVESTED_PRINCIPAL",
     "privacy_amounts": true,
     "version": "STEP13_v8_2",
@@ -48,13 +48,13 @@
     "total_invested": 20951735
   },
   "risk": {
-    "score": 47.06,
+    "score": 46.96,
     "label": "NEUTRAL",
     "contributors": [
       {
         "indicator": "US_HY_SPREAD",
-        "adjusted": 57.63,
-        "contribution": 12.6503,
+        "adjusted": 57.6,
+        "contribution": 12.6433,
         "explanation": ""
       },
       {
@@ -65,8 +65,8 @@
       },
       {
         "indicator": "FCI_TIGHTENING",
-        "adjusted": 46.47,
-        "contribution": 7.9342,
+        "adjusted": 45.93,
+        "contribution": 7.8412,
         "explanation": ""
       }
     ]
@@ -74,7 +74,7 @@
   "opportunity": [
     {
       "asset": "Gold",
-      "score": 61.38,
+      "score": 61.39,
       "label": "ATTRACTIVE",
       "components": {
         "target": 80.75,
@@ -87,7 +87,7 @@
     },
     {
       "asset": "Domestic_Equity",
-      "score": 57.21,
+      "score": 57.23,
       "label": "ATTRACTIVE",
       "components": {
         "target": 50.0,
@@ -100,7 +100,7 @@
     },
     {
       "asset": "Foreign_Equity",
-      "score": 51.0,
+      "score": 51.02,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
@@ -113,7 +113,7 @@
     },
     {
       "asset": "Bond",
-      "score": 50.98,
+      "score": 51.0,
       "label": "NEUTRAL",
       "components": {
         "target": 50.0,
