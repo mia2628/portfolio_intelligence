@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T03:09:10+09:00",
+    "generated_at": "2026-12-31T12:46:04+09:00",
     "source": "REPOSITORY_DATA_ONLY",
     "historical_source": {
       "source": "CURRENT_FILE",
@@ -17,7 +17,7 @@
     "external_network_required": false
   },
   "current": {
-    "score": 38.2,
+    "score": 37.8,
     "state": "CALM",
     "date": "2026-12-31",
     "raw": {
@@ -29,13 +29,13 @@
       },
       "VIX": {
         "name": "VIX 변화",
-        "value": -14.691,
+        "value": -15.679,
         "unit": "%",
         "source": "STEP3_CURRENT"
       },
       "US_HY_SPREAD": {
         "name": "하이일드 스프레드 변화",
-        "value": 3.146,
+        "value": 3.118,
         "unit": "bp",
         "source": "STEP3_CURRENT"
       },
@@ -48,7 +48,7 @@
     },
     "normalized": {
       "US10Y": 16.32,
-      "VIX": 18.32,
+      "VIX": 16.75,
       "US_HY_SPREAD": 66.49,
       "USDKRW": 51.58
     }
