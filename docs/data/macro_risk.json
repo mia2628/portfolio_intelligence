@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T23:48:45+09:00",
+    "generated_at": "2027-01-01T00:52:49+09:00",
     "source": "REPOSITORY_DATA_ONLY",
     "historical_source": {
       "source": "CURRENT_FILE",
@@ -19,7 +19,7 @@
   "current": {
     "score": 37.8,
     "state": "CALM",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "raw": {
       "US10Y": {
         "name": "미국 10년물 변화",
